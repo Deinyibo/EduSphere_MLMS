@@ -1,0 +1,116 @@
+.brand-mark-sm svg { display: block; }
+
+/* Premium page transitions */
+.fade-in { animation: pageIn .4s cubic-bezier(.22, 1, .36, 1); }
+@keyframes pageIn { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+
+/* Focus rings */
+button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+/* Interactive lists */
+.list-item { transition: background .15s ease, transform .15s ease; border-radius: var(--radius-sm); }
+.list-item:hover { background: var(--accent-soft); transform: translateX(4px); }
+
+/* Course card premium hover */
+.course-card { transition: transform .3s cubic-bezier(.34, 1.56, .64, 1), box-shadow .3s ease; }
+.course-card:hover { transform: translateY(-6px) scale(1.01); }
+.course-cover { transition: transform .4s ease; }
+.course-card:hover .course-cover { transform: scale(1.03); }
+
+/* Table row hover */
+tbody tr { transition: background .15s ease; }
+tbody tr:hover { background: var(--accent-soft); }
+
+/* Empty states */
+.empty-state svg { opacity: .5; transition: opacity .3s ease, transform .3s ease; }
+.empty-state:hover svg { opacity: .8; transform: scale(1.05); }
+
+/* Stat card accent glow */
+.stat-card::after { transition: opacity .3s ease; }
+.stat-card:hover::after { opacity: .6; }
+
+/* Sidebar nav micro-interaction */
+.nav-link { transition: background .18s ease, color .18s ease, transform .12s ease; }
+.nav-link:hover { transform: translateX(4px); }
+.nav-link.is-active { box-shadow: inset 3px 0 0 var(--accent); }
+
+/* Toast improved animation */
+.toast { animation: toastSlide .35s cubic-bezier(.34, 1.56, .64, 1); }
+@keyframes toastSlide { from { opacity: 0; transform: translateX(20px); } to { opacity: 1; transform: translateX(0); } }
+
+/* Auth specific */
+.auth-card .brand-mark { display: inline-flex; }
+#auth-hint { min-height: 20px; color: var(--danger); font-size: .85rem; }
+
+/* Dashboard */
+.welcome-banner {
+  background: linear-gradient(135deg, var(--accent-soft), rgba(129, 140, 248, .08));
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  margin-bottom: 28px;
+  position: relative; overflow: hidden;
+}
+.welcome-banner h2 { margin-bottom: 8px; }
+.welcome-banner p { color: var(--text-muted); max-width: 640px; }
+
+.recent-card .list-title { font-size: .95rem; }
+
+/* LMS cards */
+.lms-card { display: flex; flex-direction: column; }
+.lms-card-header { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; }
+.lms-icon { width: 48px; height: 48px; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; font-size: 1.25rem; background: var(--accent-soft); }
+.lms-card h3 { flex: 1; }
+.lms-card-meta { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: auto; }
+.lms-meta { text-align: center; padding: 10px; background: var(--bg-elevated); border-radius: var(--radius-sm); }
+.lms-meta-value { font-family: var(--font-heading); font-weight: 700; font-size: 1.1rem; }
+.lms-meta-label { font-size: .7rem; text-transform: uppercase; letter-spacing: .05em; color: var(--text-muted); }
+.lms-actions { display: flex; gap: 8px; margin-top: 16px; }
+
+/* Course cards */
+.course-card { display: flex; flex-direction: column; }
+.course-cover { height: 120px; border-radius: var(--radius-md); margin-bottom: 16px; position: relative; overflow: hidden; background: linear-gradient(135deg, var(--accent), var(--accent-2)); }
+.course-cover span { position: absolute; bottom: 12px; left: 14px; font-family: var(--font-heading); font-weight: 700; color: #fff; font-size: 1.4rem; text-shadow: 0 2px 8px rgba(0,0,0,.3); }
+.course-card h3 { margin-bottom: 6px; }
+.course-card p { color: var(--text-muted); font-size: .9rem; margin-bottom: 14px; }
+.course-footer { margin-top: auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+
+/* Learner grid */
+.learner-card { text-align: center; }
+.learner-avatar { width: 64px; height: 64px; border-radius: 50%; margin: 0 auto 14px; background: var(--accent-soft); color: var(--accent); display: flex; align-items: center; justify-content: center; font-family: var(--font-heading); font-weight: 700; font-size: 1.5rem; }
+.learner-card h4 { margin-bottom: 4px; }
+.learner-card p { color: var(--text-muted); font-size: .85rem; margin-bottom: 12px; }
+
+/* Assessment builder */
+.question-block { background: var(--bg-elevated); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 18px; margin-bottom: 16px; }
+.question-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.question-type { font-size: .75rem; font-weight: 700; text-transform: uppercase; color: var(--accent); }
+.option-row { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.option-row input[type="text"] { flex: 1; }
+.option-row input[type="radio"], .option-row input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--accent); }
+
+/* Gradebook */
+.grade-input { width: 70px; padding: 6px 8px; text-align: center; background: var(--bg-input); border: 1px solid var(--border); border-radius: 6px; color: var(--text); }
+.grade-input:focus { border-color: var(--accent); }
+
+/* Settings */
+.settings-section { margin-bottom: 32px; }
+.settings-section h3 { margin-bottom: 12px; }
+.settings-section p { color: var(--text-muted); font-size: .9rem; margin-bottom: 16px; }
+
+/* Search/filter bar */
+.toolbar { display: flex; gap: 12px; margin-bottom: 20px; flex-wrap: wrap; }
+.toolbar input, .toolbar select { min-width: 180px; flex: 1; }
+
+/* Import label */
+.import-label { cursor: pointer; }
+
+/* Calendar event */
+.cal-event { font-size: .65rem; padding: 2px 6px; border-radius: 4px; background: var(--accent-soft); color: var(--accent); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 2px; }
+
+/* Animations */
+.fade-in { animation: fadeIn .35s ease; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
